@@ -1,0 +1,46 @@
+# Dependências
+node_modules/
+
+# Next.js e build
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Testes e cobertura
+coverage/
+
+# Logs
+npm-debug.log*
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+
+# JetBrains (IntelliJ IDEA, WebStorm)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Claude Code (configuração local)
+.claude/settings.local.json
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# macOS (caso alguém use)
+.DS_Store
