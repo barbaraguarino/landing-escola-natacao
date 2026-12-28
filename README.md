@@ -14,13 +14,16 @@ Landing page de uma escola de natação **fictícia**, com aulas para bebês, cr
 - **Inclusão** e **estrutura** da escola
 - **Dúvidas frequentes**
 - **Contato** por link, sem backend
-- Layout adaptado para celular e navegação acessível
+- **Português e inglês**
+- **Temas** claro, escuro e automático
+- **Acessibilidade visual:** tamanho da letra, alto contraste, teclado e leitor de tela
+- Layout adaptado para celular
 
 ## Tecnologias
 
 - [Next.js](https://nextjs.org/) com [React](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
-- CSS Modules, sem biblioteca de estilo
+- [Tailwind CSS](https://tailwindcss.com/)
 
 O projeto usa o mínimo de dependências, com versões exatas e scripts de instalação bloqueados (`.npmrc`).
 
@@ -32,13 +35,13 @@ As versões e as instruções para instalar e rodar entram aqui quando o projeto
 landing-escola-natacao/
 ├── .claude/      configurações e travas do Claude Code
 ├── .github/      verificação automática dos PRs
-├── docs/         conteúdo da página, status e decisões
+├── docs/         backlog, conteúdo da página, status e decisões
 ├── .npmrc        proteções do npm
 ├── CLAUDE.md     regras de trabalho para o Claude
 └── LICENSE
 ```
 
-O conteúdo e a identidade visual estão em [`docs/conteudo.md`](docs/conteudo.md), o andamento em [`docs/STATUS.md`](docs/STATUS.md) e as escolhas técnicas em [`docs/decisions/`](docs/decisions/README.md).
+O conteúdo e a identidade visual estão em [`docs/conteudo.md`](docs/conteudo.md), o andamento em [`docs/STATUS.md`](docs/STATUS.md) e as escolhas técnicas em [`docs/decisoes.md`](docs/decisoes.md).
 
 ## Fluxo de trabalho (Git Flow)
 
@@ -54,11 +57,7 @@ Cada funcionalidade tem uma **issue** no GitHub ligada à sua branch, e os commi
 
 ## Roteiro
 
-1. **Base:** projeto Next.js com TypeScript
-2. **Identidade visual:** cores, fontes e logo próprios
-3. **Seções:** apresentação, modalidades, horários, inclusão, estrutura, dúvidas e contato
-4. **Acabamento:** celular, acessibilidade e desempenho
-5. **Publicação** em hospedagem gratuita
+O passo a passo está em [`docs/backlog.md`](docs/backlog.md), em três fases: base, seções da página, e acabamento com publicação.
 
 ## Licença
 
