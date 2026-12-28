@@ -5,13 +5,16 @@ Landing page de uma escola de natação fictícia, para portfólio. As regras ge
 ## Onde está cada coisa
 
 - `docs/STATUS.md`: estado atual e próximos passos. Leia no início e atualize ao terminar uma tarefa.
-- `docs/decisions/README.md`: índice das decisões. Leia antes de propor algo grande e registre as novas seguindo `_modelo.md`.
+- `docs/backlog.md`: passo a passo do projeto. A issue só é criada quando o item vai começar; atualize a situação no mesmo PR.
+- `docs/decisoes.md`: todas as decisões, em um arquivo só. Leia antes de propor algo grande. Registre apenas o que muda o projeto e tinha alternativa real, em poucas linhas; não crie um arquivo por decisão.
 - `docs/conteudo.md`: fonte dos textos, modalidades e horários.
+- `docs/arquitetura.md`: pastas, responsabilidades, direção das dependências e testes. Siga ao criar ou mover arquivos.
 - `.claude/rules/`: regras que só carregam ao mexer nos arquivos de cada área.
 
 ## Stack
 
-- Next.js, React e TypeScript, com CSS Modules.
+- Next.js, React e TypeScript, com Tailwind CSS.
+- Português em `/` e inglês em `/en`, temas claro, escuro e alto contraste, com meta na WCAG 2.2 AA.
 - Página estática, sem backend. Se algo exigir servidor, avise antes.
 
 ## Comandos
@@ -20,7 +23,7 @@ O projeto Next.js ainda não foi criado. Registre aqui os comandos reais quando 
 
 ## Dependências
 
-- Só o essencial: Next.js, React, TypeScript e os tipos. Para propor outra, explique por que o CSS, o navegador ou o Next.js não resolvem.
+- Só o essencial: Next.js, React, TypeScript, os tipos e Tailwind CSS. Para propor outra, explique por que o CSS, o navegador ou o Next.js não resolvem.
 - Versões exatas, com o `package-lock.json` no repositório. Para instalar o que já está definido, use `npm ci`.
 - O `.npmrc` bloqueia scripts de instalação dos pacotes. Não desative isso sem o sim da usuária.
 - Antes de adicionar ou atualizar um pacote, confira o nome, a origem, a licença e se há alerta de segurança.
