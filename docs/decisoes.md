@@ -10,9 +10,9 @@ Só entram escolhas que mudam o projeto e tinham alternativa real. Cada uma ocup
 
 ## Escola fictícia (2026-12-28)
 
-- **Por quê:** o conteúdo se inspira nos serviços de uma escola real, mas o projeto é um portfólio público e não a representa. Nome, logo, contatos, pessoas e textos são fictícios, e a página avisa isso.
+- **Por quê:** o conteúdo se inspira nos serviços de uma escola real, mas o projeto é um portfólio público e não a representa. Nome, logo, contatos, local e textos são fictícios, e a página avisa isso.
 - **Alternativa:** usar a identidade real, o que exigiria autorização.
-- **Atenção:** "Maré Viva" é provisório. Antes de publicar, verificar se já existe uma escola com esse nome.
+- **Atenção:** o nome é "Compasso" (antes, "Maré Viva", que lembrava só piscina). Uma busca simples não achou escola do ramo com esse nome no Rio de Janeiro; conferir de novo antes de publicar.
 
 ## Tailwind CSS e poucas dependências (2026-12-28)
 
@@ -20,11 +20,11 @@ Só entram escolhas que mudam o projeto e tinham alternativa real. Cada uma ocup
 - **Alternativas:** CSS Modules (escolha anterior, com menos pacotes) e biblioteca de componentes (esconde o que o projeto quer demonstrar).
 - **Atenção:** os pacotes obrigatórios passam de 21 para 39, sem falhas conhecidas no `npm audit` nesta data.
 
-## Arquitetura por seções e testes com `node:test` (2026-12-28)
+## Arquitetura em módulos, com testes no fim (2026-12-28)
 
-- **Por quê:** cada seção muda sem afetar as outras, e dados sem React são simples de testar. O `node:test` já vem no Node.js. Detalhes em [`arquitetura.md`](arquitetura.md).
-- **Alternativas:** Vitest com Testing Library e Playwright (mais recursos e mais dependências) e arquitetura em camadas completa (sem utilidade numa página sem regras de negócio).
-- **Atenção:** o comportamento no navegador é conferido à mão no início. Falta confirmar que o `node:test` roda bem com o TypeScript do projeto.
+- **Por quê:** cada parte da página fica em um módulo fechado, com tela, regras e conteúdo separados. Mudar um módulo não afeta os outros, e regras sem React são simples de testar. Os princípios SOLID, adaptados a componentes, guiam a revisão. O código nasce testável, mas os testes são escritos depois das seções, com o `node:test`, que já vem no Node.js. Detalhes em [`arquitetura.md`](arquitetura.md).
+- **Alternativas:** pastas por tipo de arquivo (primeira proposta, que espalhava cada seção por várias pastas), escrever os testes junto com cada seção (encontra erros mais cedo), Vitest com Testing Library e Playwright (mais recursos e mais dependências) e arquitetura em camadas completa (sem utilidade numa página sem regras de negócio).
+- **Atenção:** até lá, cada item é conferido à mão. Falta confirmar que o `node:test` roda bem com o TypeScript do projeto. O ESLint ficou de fora porque traz vários pacotes; tipos, build e um script próprio cobrem o essencial.
 
 ## Português e inglês em endereços separados (2026-12-28)
 
@@ -34,6 +34,18 @@ Só entram escolhas que mudam o projeto e tinham alternativa real. Cada uma ocup
 
 ## Temas e acessibilidade em uma única página (2026-12-28)
 
-- **Por quê:** uma versão separada tende a ficar desatualizada e isola quem precisa dela. A página oferece tema claro, escuro ou automático, tamanho da letra e alto contraste, com as escolhas guardadas só no navegador.
-- **Alternativas:** página separada e ferramenta pronta que se sobrepõe ao site.
+- **Por quê:** uma versão separada tende a ficar desatualizada e isola quem precisa dela. A página oferece tema claro, escuro ou automático, alto contraste e pausa das animações, com as escolhas guardadas só no navegador.
+- **Alternativas:** botões de tamanho da letra (escolha anterior; o zoom do navegador já resolve, e o layout se adapta a ele), página separada e ferramenta pronta que se sobrepõe ao site.
 - **Atenção:** a meta é a WCAG 2.2 AA, e só pode ser declarada depois da revisão prevista no backlog.
+
+## Design aprovado antes do código (2026-12-28)
+
+- **Por quê:** mudar um desenho é mais rápido do que mudar seções prontas, e os temas e idiomas são vistos juntos desde o início.
+- **Alternativa:** definir o visual direto no código, seção por seção.
+- **Atenção:** o desenho é feito num artefato do Claude, que é privado. O link não entra no repositório; o que for aprovado é registrado em `conteudo.md`.
+
+## Fotos de banco gratuito e mapa próprio (2026-12-28)
+
+- **Por quê:** fotos reais passam mais seriedade do que ilustrações. O mapa desenhado acompanha os temas, não carrega nada de terceiros e não exige chave nem conta.
+- **Alternativas:** ilustrações animadas (primeira versão, que parecia infantil) e mapa incorporado do Google (interativo, mas com código e rastreamento de terceiros).
+- **Atenção:** o local é a Lagoa Rodrigo de Freitas, só como ilustração. O crédito do OpenStreetMap é obrigatório. Autoria e origem das fotos ficam em `conteudo.md`.
