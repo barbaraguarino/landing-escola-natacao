@@ -1,22 +1,22 @@
-# Maré Viva: landing page de uma escola de natação
+# Compasso: landing page de uma escola de natação, lutas e treino
 
-Landing page de uma escola de natação **fictícia**, com aulas para bebês, crianças e adultos. É um projeto de portfólio para praticar **Next.js**, **React** e **TypeScript**.
+Landing page de uma escola **fictícia** de natação, lutas e preparação física, com aulas de bebês a idosos. É um projeto de portfólio para praticar **Next.js**, **React** e **TypeScript**.
 
 > **Status:** em preparação. O repositório está configurado; o código da página ainda não foi criado (veja o [Roteiro](#roteiro)).
 
-> **Aviso:** "Maré Viva" é um nome provisório e fictício. Os contatos e as pessoas citados na página também são fictícios.
+> **Aviso:** "Compasso" é um nome fictício. O local e os contatos da página também são fictícios, e as fotos são de banco de imagens.
 
 ## Funcionalidades previstas
 
-- **Apresentação** com o botão "Agendar aula experimental"
+- **Apresentação** com o botão "Ver horários"
 - **Modalidades** na água e fora dela
-- **Horários** por turma
-- **Inclusão** e **estrutura** da escola
+- **Horários** por turma, com filtro por público e por modalidade
+- **Onde fica**, com foto e mapa ilustrativos
 - **Dúvidas frequentes**
-- **Contato** por link, sem backend
+- **Contato** por WhatsApp e e-mail, sem backend
 - **Português e inglês**
 - **Temas** claro, escuro e automático
-- **Acessibilidade visual:** tamanho da letra, alto contraste, teclado e leitor de tela
+- **Acessibilidade visual:** alto contraste, zoom do navegador, pausa das animações, teclado e leitor de tela
 - Layout adaptado para celular
 
 ## Tecnologias

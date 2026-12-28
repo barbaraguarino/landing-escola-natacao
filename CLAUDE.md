@@ -1,4 +1,4 @@
-# Landing page Maré Viva
+# Landing page Compasso
 
 Landing page de uma escola de natação fictícia, para portfólio. As regras gerais (idioma, "Aprovo", links e forma de trabalhar) ficam no `CLAUDE.md` global da usuária e não se repetem aqui.
 
@@ -8,7 +8,7 @@ Landing page de uma escola de natação fictícia, para portfólio. As regras ge
 - `docs/backlog.md`: passo a passo do projeto. A issue só é criada quando o item vai começar; atualize a situação no mesmo PR.
 - `docs/decisoes.md`: todas as decisões, em um arquivo só. Leia antes de propor algo grande. Registre apenas o que muda o projeto e tinha alternativa real, em poucas linhas; não crie um arquivo por decisão.
 - `docs/conteudo.md`: fonte dos textos, modalidades e horários.
-- `docs/arquitetura.md`: pastas, responsabilidades, direção das dependências e testes. Siga ao criar ou mover arquivos.
+- `docs/arquitetura.md`: módulos, camadas, direção das dependências e regras para código testável. Siga ao criar ou mover arquivos.
 - `.claude/rules/`: regras que só carregam ao mexer nos arquivos de cada área.
 
 ## Stack
@@ -42,6 +42,6 @@ O projeto Next.js ainda não foi criado. Registre aqui os comandos reais quando 
 ## Nunca
 
 - Escrever no repositório, que é público, o nome, o logo, o telefone, o endereço, os perfis, as fotos ou as frases da escola real que serviu de inspiração.
-- Inventar modalidade, horário, depoimento, número de alunos ou certificação.
+- Criar modalidade ou horário fora do que está em `docs/conteudo.md`, ou inventar depoimento, número de alunos ou certificação.
 - Colocar segredos no código ou em variáveis `NEXT_PUBLIC_*`, que ficam visíveis no navegador.
 - Mesclar ou aprovar PR. Quem mescla é a usuária.
