@@ -2,12 +2,13 @@
 
 ## Agora
 
-- Item 1 do [backlog](backlog.md) pronto na branch `feature/base-nextjs`: `/` e `/en` abrem com o idioma certo, e tipos e build passam. Falta o PR para a `develop`.
+- Item 1 do [backlog](backlog.md) concluído e mesclado na `develop` (PR 2): `/` e `/en` abrem com o idioma certo.
 - Item 2: design aprovado em 2026-12-28 e registrado em [`conteudo.md`](conteudo.md).
+- Item 3: feito na branch `feature/verificacao-prs`. Cada PR confere importações entre pastas, tipos e build.
 
 ## Próximos passos
 
-Item 3 do [backlog](backlog.md): verificação automática nos PRs.
+Item 4 do [backlog](backlog.md): cores, fonte e componentes comuns.
 
 ## Dúvidas em aberto
 
