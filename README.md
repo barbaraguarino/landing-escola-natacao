@@ -1,30 +1,47 @@
-# Maré Viva: landing page de uma escola de natação
+# Compasso: landing page de uma escola de natação, lutas e treino
 
-Landing page de uma escola de natação **fictícia**, com aulas para bebês, crianças e adultos. É um projeto de portfólio para praticar **Next.js**, **React** e **TypeScript**.
+Landing page de uma escola **fictícia** de natação, lutas e preparação física, com aulas de bebês a idosos. É um projeto de portfólio para praticar **Next.js**, **React** e **TypeScript**.
 
-> **Status:** em preparação. O repositório está configurado; o código da página ainda não foi criado (veja o [Roteiro](#roteiro)).
+> **Status:** em desenvolvimento. A base do projeto está pronta; as seções da página ainda não foram criadas (veja o [Roteiro](#roteiro)).
 
-> **Aviso:** "Maré Viva" é um nome provisório e fictício. Os contatos e as pessoas citados na página também são fictícios.
+> **Aviso:** "Compasso" é um nome fictício. O local e os contatos da página também são fictícios, e as fotos são de banco de imagens.
 
 ## Funcionalidades previstas
 
-- **Apresentação** com o botão "Agendar aula experimental"
+- **Apresentação** com o botão "Ver horários"
 - **Modalidades** na água e fora dela
-- **Horários** por turma
-- **Inclusão** e **estrutura** da escola
+- **Horários** por turma, com filtro por público e por modalidade
+- **Onde fica**, com foto e mapa ilustrativos
 - **Dúvidas frequentes**
-- **Contato** por link, sem backend
-- Layout adaptado para celular e navegação acessível
+- **Contato** por WhatsApp e e-mail, sem backend
+- **Português e inglês**
+- **Temas** claro, escuro e automático
+- **Acessibilidade visual:** alto contraste, zoom do navegador, pausa das animações, teclado e leitor de tela
+- Layout adaptado para celular
 
 ## Tecnologias
 
-- [Next.js](https://nextjs.org/) com [React](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- CSS Modules, sem biblioteca de estilo
+- [Next.js](https://nextjs.org/) 16 com [React](https://react.dev/) 19
+- [TypeScript](https://www.typescriptlang.org/) 7
+- [Tailwind CSS](https://tailwindcss.com/) 4
 
 O projeto usa o mínimo de dependências, com versões exatas e scripts de instalação bloqueados (`.npmrc`).
 
-As versões e as instruções para instalar e rodar entram aqui quando o projeto Next.js for criado.
+## Como rodar
+
+Precisa do [Node.js](https://nodejs.org/) 20.9 ou mais novo (desenvolvido com o 26).
+
+```bash
+npm ci
+npm run dev
+```
+
+A página abre em `http://localhost:3000`, e a versão em inglês em `http://localhost:3000/en`.
+
+| Comando | Faz |
+|---|---|
+| `npm run tipos` | Verifica os tipos |
+| `npm run build` | Gera a página estática na pasta `out/` |
 
 ## Estrutura do projeto
 
@@ -32,13 +49,14 @@ As versões e as instruções para instalar e rodar entram aqui quando o projeto
 landing-escola-natacao/
 ├── .claude/      configurações e travas do Claude Code
 ├── .github/      verificação automática dos PRs
-├── docs/         conteúdo da página, status e decisões
+├── docs/         backlog, conteúdo da página, status e decisões
+├── src/          código da página
 ├── .npmrc        proteções do npm
 ├── CLAUDE.md     regras de trabalho para o Claude
 └── LICENSE
 ```
 
-O conteúdo e a identidade visual estão em [`docs/conteudo.md`](docs/conteudo.md), o andamento em [`docs/STATUS.md`](docs/STATUS.md) e as escolhas técnicas em [`docs/decisions/`](docs/decisions/README.md).
+O conteúdo e a identidade visual estão em [`docs/conteudo.md`](docs/conteudo.md), o andamento em [`docs/STATUS.md`](docs/STATUS.md) e as escolhas técnicas em [`docs/decisoes.md`](docs/decisoes.md).
 
 ## Fluxo de trabalho (Git Flow)
 
@@ -54,11 +72,7 @@ Cada funcionalidade tem uma **issue** no GitHub ligada à sua branch, e os commi
 
 ## Roteiro
 
-1. **Base:** projeto Next.js com TypeScript
-2. **Identidade visual:** cores, fontes e logo próprios
-3. **Seções:** apresentação, modalidades, horários, inclusão, estrutura, dúvidas e contato
-4. **Acabamento:** celular, acessibilidade e desempenho
-5. **Publicação** em hospedagem gratuita
+O passo a passo está em [`docs/backlog.md`](docs/backlog.md), em três fases: base, seções da página, e acabamento com publicação.
 
 ## Licença
 
