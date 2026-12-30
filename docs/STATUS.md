@@ -1,14 +1,13 @@
-# Status (atualizado em 2026-12-28)
+# Status (atualizado em 2026-12-30)
 
 ## Agora
 
-- Item 1 do [backlog](backlog.md), na branch `feature/base-nextjs`: Node.js 26 instalado; falta criar o projeto Next.js.
-- Arquitetura e backlog revisados a partir do design. O código só começa com o sim da autora.
+- Item 1 do [backlog](backlog.md) pronto na branch `feature/base-nextjs`: `/` e `/en` abrem com o idioma certo, e tipos e build passam. Falta o PR para a `develop`.
 - Item 2: design aprovado em 2026-12-28 e registrado em [`conteudo.md`](conteudo.md).
 
 ## Próximos passos
 
-Seguir a ordem do [backlog](backlog.md).
+Item 3 do [backlog](backlog.md): verificação automática nos PRs.
 
 ## Dúvidas em aberto
 

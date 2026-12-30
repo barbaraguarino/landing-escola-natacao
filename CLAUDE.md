@@ -19,7 +19,14 @@ Landing page de uma escola de natação fictícia, para portfólio. As regras ge
 
 ## Comandos
 
-O projeto Next.js ainda não foi criado. Registre aqui os comandos reais quando existirem e não invente outros.
+- `npm ci`: instala as versões travadas.
+- `npm run dev`: servidor de desenvolvimento em `http://localhost:3000`.
+- `npm run tipos`: verificação de tipos.
+- `npm run build`: gera a página estática em `out/`.
+
+Não há comando de testes ainda. Registre aqui só comandos que existem no `package.json`.
+
+A documentação da versão instalada do Next.js fica em `node_modules/next/dist/docs/`.
 
 ## Dependências
 

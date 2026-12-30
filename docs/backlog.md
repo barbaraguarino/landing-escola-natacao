@@ -8,7 +8,7 @@ Passo a passo do projeto, em ordem. A issue é criada só quando o item vai come
 
 | Nº | Item | Pronto quando | Situação | Issue |
 |---|---|---|---|---|
-| 1 | Criar a base do projeto Next.js | Build passa com Tailwind, e `/` e `/en` abrem com o idioma certo declarado | em andamento | [#1](https://github.com/barbaraguarino/landing-escola-natacao/issues/1) |
+| 1 | Criar a base do projeto Next.js | Build passa com Tailwind, e `/` e `/en` abrem com o idioma certo declarado | feito | [#1](https://github.com/barbaraguarino/landing-escola-natacao/issues/1) |
 | 2 | Desenhar a identidade visual e o layout | Design aprovado em celular e computador, com nome, logo próprio, fontes e temas claro, escuro e alto contraste com contraste conferido | feito | |
 | 3 | Verificação automática nos PRs | Cada PR confere tipos, build e as regras de importação entre pastas, com um script próprio e sem pacote novo | a fazer | |
 | 4 | Cores, fonte e componentes comuns | Variáveis dos três temas, fonte servida pelo próprio site e `Botao`, `Secao` e `Logo` prontos | a fazer | |

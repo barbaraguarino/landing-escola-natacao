@@ -2,7 +2,7 @@
 
 Landing page de uma escola **fictícia** de natação, lutas e preparação física, com aulas de bebês a idosos. É um projeto de portfólio para praticar **Next.js**, **React** e **TypeScript**.
 
-> **Status:** em preparação. O repositório está configurado; o código da página ainda não foi criado (veja o [Roteiro](#roteiro)).
+> **Status:** em desenvolvimento. A base do projeto está pronta; as seções da página ainda não foram criadas (veja o [Roteiro](#roteiro)).
 
 > **Aviso:** "Compasso" é um nome fictício. O local e os contatos da página também são fictícios, e as fotos são de banco de imagens.
 
@@ -21,13 +21,27 @@ Landing page de uma escola **fictícia** de natação, lutas e preparação fís
 
 ## Tecnologias
 
-- [Next.js](https://nextjs.org/) com [React](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Tailwind CSS](https://tailwindcss.com/)
+- [Next.js](https://nextjs.org/) 16 com [React](https://react.dev/) 19
+- [TypeScript](https://www.typescriptlang.org/) 7
+- [Tailwind CSS](https://tailwindcss.com/) 4
 
 O projeto usa o mínimo de dependências, com versões exatas e scripts de instalação bloqueados (`.npmrc`).
 
-As versões e as instruções para instalar e rodar entram aqui quando o projeto Next.js for criado.
+## Como rodar
+
+Precisa do [Node.js](https://nodejs.org/) 20.9 ou mais novo (desenvolvido com o 26).
+
+```bash
+npm ci
+npm run dev
+```
+
+A página abre em `http://localhost:3000`, e a versão em inglês em `http://localhost:3000/en`.
+
+| Comando | Faz |
+|---|---|
+| `npm run tipos` | Verifica os tipos |
+| `npm run build` | Gera a página estática na pasta `out/` |
 
 ## Estrutura do projeto
 
@@ -36,6 +50,7 @@ landing-escola-natacao/
 ├── .claude/      configurações e travas do Claude Code
 ├── .github/      verificação automática dos PRs
 ├── docs/         backlog, conteúdo da página, status e decisões
+├── src/          código da página
 ├── .npmrc        proteções do npm
 ├── CLAUDE.md     regras de trabalho para o Claude
 └── LICENSE
