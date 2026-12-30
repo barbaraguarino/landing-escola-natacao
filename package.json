@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "importacoes": "node scripts/verificar-importacoes.mjs",
     "tipos": "next typegen && tsc --noEmit"
   },
   "dependencies": {
