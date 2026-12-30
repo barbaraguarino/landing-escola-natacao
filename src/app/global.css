@@ -1,1 +1,66 @@
 @import "tailwindcss";
+
+/* Cores e fonte do projeto. Os valores vêm de docs/conteudo.md.
+   light-dark() escolhe o primeiro valor no tema claro e o segundo no escuro. */
+@theme static {
+  /* Remove as cores e fontes padrão do Tailwind: só as daqui funcionam */
+  --color-*: initial;
+  --font-*: initial;
+
+  --color-fundo: light-dark(#ffffff, #0b1624);
+  --color-fundo-alternado: light-dark(#eaf0f5, #16283d);
+  --color-fundo-escuro: light-dark(#0c2340, #07101c);
+  --color-texto: light-dark(#0c2340, #edf2f7);
+  --color-texto-secundario: light-dark(#4a5b70, #b3c0cf);
+  --color-linha: light-dark(#d3dae2, #2b3b4f);
+  --color-botao: light-dark(#0c2340, #edf2f7);
+  --color-botao-texto: light-dark(#ffffff, #0c2340);
+  --color-detalhe-logo: #f0782a;
+
+  --shadow-botao: 0 0.55rem 1.4rem #04121f40;
+
+  /* Definida pelo next/font em Documento.tsx, já com a Verdana de reserva */
+  --font-sans: var(--fonte-atkinson);
+}
+
+@layer base {
+  /* Sem escolha da pessoa, vale o tema do sistema */
+  :root {
+    color-scheme: light dark;
+    font-size: 90%;
+  }
+
+  :root[data-tema="claro"] {
+    color-scheme: light;
+  }
+
+  :root[data-tema="escuro"] {
+    color-scheme: dark;
+  }
+
+  /* Fica depois dos temas para valer com qualquer um deles */
+  :root[data-contraste="alto"] {
+    color-scheme: dark;
+    --color-fundo: #000000;
+    --color-fundo-alternado: #000000;
+    --color-fundo-escuro: #000000;
+    --color-texto: #ffffff;
+    --color-texto-secundario: #ffffff;
+    --color-linha: #ffffff;
+    --color-botao: #ffd60a;
+    --color-botao-texto: #000000;
+    --color-detalhe-logo: #ffd60a;
+  }
+
+  body {
+    background-color: var(--color-fundo);
+    color: var(--color-texto);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-texto);
+    outline-offset: 3px;
+  }
+}
