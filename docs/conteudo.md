@@ -108,13 +108,15 @@ Tom sóbrio, para o adulto que decide: pouca cor, poucos elementos e layout cent
 |---|---|---|---|
 | Fundo | `#ffffff` | `#0b1624` | `#000000` |
 | Fundo alternado (horários e dúvidas) | `#eaf0f5` | `#16283d` | `#000000` |
+| Fundo escuro (contato e rodapé) | `#0c2340` | `#07101c` | `#000000` |
 | Texto | `#0c2340` | `#edf2f7` | `#ffffff` |
 | Texto secundário | `#4a5b70` | `#b3c0cf` | `#ffffff` |
 | Linhas | `#d3dae2` | `#2b3b4f` | `#ffffff` |
 | Botão e o texto dele | `#0c2340` e `#ffffff` | `#edf2f7` e `#0c2340` | `#ffd60a` e `#000000` |
 | Detalhe do logo | `#f0782a` | `#f0782a` | `#ffd60a` |
 
-- **Fonte:** Atkinson Hyperlegible Next, feita para facilitar a leitura, com Verdana de reserva.
+- **Fonte:** Atkinson Hyperlegible Next, feita para facilitar a leitura, com Verdana de reserva. O build baixa a fonte do [Google Fonts](https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next) e o próprio site a serve.
+- **Licença da fonte:** [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/atkinsonhyperlegiblenext/OFL.txt), que permite uso na web. Projeto do Braille Institute, com [código aberto](https://github.com/googlefonts/atkinson-hyperlegible-next).
 - **Abertura:** ocupa a tela inteira, com o texto direto sobre a água em movimento, um véu escuro e uma seta que desce até as modalidades. No alto contraste, o fundo é preto.
 - **Movimento:** as seções surgem ao rolar e os links e fotos reagem ao mouse. Tudo para com "Pausar animações" ou se o sistema pedir menos movimento.
 - **Leveza:** filtros em texto com um traço embaixo, sem caixas.

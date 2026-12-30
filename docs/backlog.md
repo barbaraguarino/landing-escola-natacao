@@ -11,7 +11,7 @@ Passo a passo do projeto, em ordem. A issue é criada só quando o item vai come
 | 1 | Criar a base do projeto Next.js | Build passa com Tailwind, e `/` e `/en` abrem com o idioma certo declarado | feito | [#1](https://github.com/barbaraguarino/landing-escola-natacao/issues/1) |
 | 2 | Desenhar a identidade visual e o layout | Design aprovado em celular e computador, com nome, logo próprio, fontes e temas claro, escuro e alto contraste com contraste conferido | feito | |
 | 3 | Verificação automática nos PRs | Cada PR confere tipos, build e as regras de importação entre pastas, com um script próprio e sem pacote novo | feito | [#3](https://github.com/barbaraguarino/landing-escola-natacao/issues/3) |
-| 4 | Cores, fonte e componentes comuns | Variáveis dos três temas, fonte servida pelo próprio site e `Botao`, `Secao` e `Logo` prontos | a fazer | |
+| 4 | Cores, fonte e componentes comuns | Variáveis dos três temas, fonte servida pelo próprio site e `Botao`, `Secao` e `Logo` prontos | feito | [#5](https://github.com/barbaraguarino/landing-escola-natacao/issues/5) |
 | 5 | Criar cabeçalho e rodapé | O menu e a troca de idioma funcionam no celular, há o link "Pular para o conteúdo" e o rodapé mostra menu, aviso de projeto fictício e créditos das fotos | a fazer | |
 | 6 | Preferências de leitura | Tema, contraste e pausa das animações mudam a página, continuam após recarregar, ignoram valor salvo inválido e funcionam pelo teclado | a fazer | |
 
