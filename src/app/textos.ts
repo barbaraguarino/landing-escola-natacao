@@ -7,6 +7,10 @@ type Textos = {
   titulo: string;
   aviso: string;
   outroIdioma: { nome: string; codigo: string; endereco: string };
+  verHorarios: string;
+  // Amostras da página provisória: cada seção real terá os próprios textos no módulo dela
+  horarios: { titulo: string; turma: string; idade: string; quando: string };
+  local: { titulo: string; bairro: string; aviso: string; verNoMapa: string };
 };
 
 export const textos: Record<Idioma, Textos> = {
@@ -19,6 +23,19 @@ export const textos: Record<Idioma, Textos> = {
     aviso:
       "Compasso é um projeto fictício, criado para portfólio. Nome, local, contatos e textos não são de uma escola real.",
     outroIdioma: { nome: "English", codigo: "en", endereco: "/en" },
+    verHorarios: "Ver horários",
+    horarios: {
+      titulo: "Turmas e horários",
+      turma: "Hidroterapia",
+      idade: "Adultos e idosos",
+      quando: "Seg. e qua., 14h",
+    },
+    local: {
+      titulo: "Onde fica",
+      bairro: "Lagoa, Rio de Janeiro",
+      aviso: "Local ilustrativo",
+      verNoMapa: "Ver no mapa",
+    },
   },
   en: {
     codigoDoIdioma: "en",
@@ -29,5 +46,18 @@ export const textos: Record<Idioma, Textos> = {
     aviso:
       "Compasso is a fictional project, created for a portfolio. The name, location, contacts and text do not belong to a real school.",
     outroIdioma: { nome: "Português", codigo: "pt-BR", endereco: "/" },
+    verHorarios: "See schedule",
+    horarios: {
+      titulo: "Classes and schedule",
+      turma: "Aquatic therapy",
+      idade: "Adults and older adults",
+      quando: "Mon, Wed, 2:00 pm",
+    },
+    local: {
+      titulo: "Location",
+      bairro: "Lagoa, Rio de Janeiro",
+      aviso: "Illustrative location",
+      verNoMapa: "View on the map",
+    },
   },
 };
