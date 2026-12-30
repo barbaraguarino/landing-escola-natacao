@@ -1,0 +1,38 @@
+# Falha o PR se as importações entre pastas, os tipos ou o build tiverem erro.
+#
+# Só actions oficiais do GitHub, fixadas pelo SHA completo: uma tag pode mudar
+# de lugar, o SHA não. Ao atualizar, troque o SHA e o comentário da versão.
+name: Verificar código
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Preparar o Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+
+      - name: Instalar as versões travadas
+        run: npm ci
+
+      - name: Verificar importações entre pastas
+        run: npm run importacoes
+
+      - name: Verificar tipos
+        run: npm run tipos
+
+      - name: Gerar a página
+        run: npm run build
