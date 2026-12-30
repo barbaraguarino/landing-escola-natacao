@@ -28,6 +28,8 @@ src/
 | `compartilhado/` | Peças genéricas, sem saber nada da escola | Nenhuma |
 | `dominio/` | Tipos usados por mais de um módulo, sem telas nem dados | Nenhuma |
 
+O comando `npm run importacoes` confere essas regras e roda em cada PR.
+
 Um módulo nunca importa outro. Quando dois precisam se encontrar, quem junta é o `app/`:
 
 - o rodapé recebe os controles de leitura já prontos;

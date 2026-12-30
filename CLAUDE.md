@@ -21,10 +21,11 @@ Landing page de uma escola de natação fictícia, para portfólio. As regras ge
 
 - `npm ci`: instala as versões travadas.
 - `npm run dev`: servidor de desenvolvimento em `http://localhost:3000`.
+- `npm run importacoes`: confere as regras de importação entre as pastas de `src/`.
 - `npm run tipos`: verificação de tipos.
 - `npm run build`: gera a página estática em `out/`.
 
-Não há comando de testes ainda. Registre aqui só comandos que existem no `package.json`.
+Cada PR roda `importacoes`, `tipos` e `build` sozinho (`.github/workflows/verificar-codigo.yml`). Não há comando de testes ainda. Registre aqui só comandos que existem no `package.json`.
 
 A documentação da versão instalada do Next.js fica em `node_modules/next/dist/docs/`.
 
@@ -34,6 +35,13 @@ A documentação da versão instalada do Next.js fica em `node_modules/next/dist
 - Versões exatas, com o `package-lock.json` no repositório. Para instalar o que já está definido, use `npm ci`.
 - O `.npmrc` bloqueia scripts de instalação dos pacotes. Não desative isso sem o sim da usuária.
 - Antes de adicionar ou atualizar um pacote, confira o nome, a origem, a licença e se há alerta de segurança.
+
+## Divisão entre os chats
+
+- O chat gerente planeja, cria a issue e a branch e confere o PR.
+- Cada chat de tarefa faz um único item do backlog.
+- O que vale para todos fica nos documentos, não na conversa.
+- Quem mescla é a usuária.
 
 ## Git e issues
 
