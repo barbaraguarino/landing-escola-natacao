@@ -111,6 +111,7 @@ Tom sóbrio, para o adulto que decide: pouca cor, poucos elementos e layout cent
 | Fundo escuro (contato e rodapé) | `#0c2340` | `#07101c` | `#000000` |
 | Texto | `#0c2340` | `#edf2f7` | `#ffffff` |
 | Texto secundário | `#4a5b70` | `#b3c0cf` | `#ffffff` |
+| Texto sobre o fundo escuro, e o foco nele | `#ffffff` | `#ffffff` | `#ffffff` |
 | Linhas | `#d3dae2` | `#2b3b4f` | `#ffffff` |
 | Botão e o texto dele | `#0c2340` e `#ffffff` | `#edf2f7` e `#0c2340` | `#ffd60a` e `#000000` |
 | Detalhe do logo | `#f0782a` | `#f0782a` | `#ffd60a` |
