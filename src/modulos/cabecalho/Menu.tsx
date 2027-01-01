@@ -1,8 +1,7 @@
 "use client";
 
 import { type FocusEvent, useEffect, useRef, useState } from "react";
-
-export type Ancora = { id: string; nome: string };
+import type { Ancora } from "@/compartilhado/ancora";
 
 type Props = { ancoras: Ancora[]; nome: string; textoDoBotao: string };
 

@@ -1,7 +1,8 @@
+import type { Ancora } from "@/compartilhado/ancora";
 import type { Idioma } from "@/compartilhado/idioma";
 import { Logo } from "@/compartilhado/Logo";
 import { TrocaIdioma } from "@/compartilhado/TrocaIdioma";
-import { type Ancora, Menu } from "./Menu";
+import { Menu } from "./Menu";
 import { textos } from "./textos";
 
 type Props = {
