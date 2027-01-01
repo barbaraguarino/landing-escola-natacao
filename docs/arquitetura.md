@@ -15,7 +15,7 @@ src/
 │   │   ├── dados.ts          dados e tipos
 │   │   └── textos.ts         português e inglês
 │   └── ...
-├── compartilhado/            peças visuais genéricas e o tipo Idioma
+├── compartilhado/            peças visuais genéricas e os tipos Idioma e Ancora
 └── dominio/                  só os tipos comuns da escola: Publico e Modalidade
 ```
 
@@ -50,7 +50,7 @@ Um módulo nunca importa outro. Quando dois precisam se encontrar, quem junta é
 | `preferencias` | Tema, Contraste, Pausa | Validar o que foi salvo | Tudo |
 | `rodape` | MenuRodape, Creditos | Nenhuma | Nada |
 
-Em `compartilhado/` ficam `Botao`, `Secao`, `Logo`, `TrocaIdioma` (usado no cabeçalho e no rodapé) e `Surgir` (entrada ao rolar).
+Em `compartilhado/` ficam `Botao`, `Secao`, `Logo`, `TrocaIdioma` (usado no cabeçalho e no rodapé) e `Surgir` (entrada ao rolar), além dos tipos `Idioma` e `Ancora` (id e nome de cada link dos menus).
 
 ## Dentro de um módulo
 
