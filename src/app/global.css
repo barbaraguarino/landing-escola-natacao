@@ -12,6 +12,7 @@
   --color-fundo-escuro: light-dark(#0c2340, #07101c);
   --color-texto: light-dark(#0c2340, #edf2f7);
   --color-texto-secundario: light-dark(#4a5b70, #b3c0cf);
+  --color-texto-sobre-escuro: #ffffff;
   --color-linha: light-dark(#d3dae2, #2b3b4f);
   --color-botao: light-dark(#0c2340, #edf2f7);
   --color-botao-texto: light-dark(#ffffff, #0c2340);
@@ -23,11 +24,53 @@
   --font-sans: var(--fonte-atkinson);
 }
 
+/* Altura mínima da tela para o cabeçalho ficar fixo sem tomar espaço demais */
+@custom-variant tela-alta (@media (min-height: 30em));
+
+/* Link dos menus: um traço embaixo aparece com o mouse, o foco ou no item atual */
+@utility link-de-menu {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.0625rem;
+  min-height: 3.0625rem;
+  font-weight: 500;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0.5rem;
+    height: 2px;
+    background-color: currentColor;
+    transform: scaleX(0);
+  }
+
+  &:is(:hover, :focus-visible, [aria-current])::after {
+    transform: scaleX(1);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &::after {
+      transition: transform 0.25s ease;
+    }
+  }
+}
+
 @layer base {
   /* Sem escolha da pessoa, vale o tema do sistema */
   :root {
     color-scheme: light dark;
     font-size: 90%;
+
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
+    }
+
+    /* Espaço do cabeçalho fixo, para ele não cobrir o destino de um link nem o foco */
+    @variant tela-alta {
+      scroll-padding-top: 5rem;
+    }
   }
 
   :root[data-tema="claro"] {
@@ -62,5 +105,10 @@
   :focus-visible {
     outline: 3px solid var(--color-texto);
     outline-offset: 3px;
+  }
+
+  /* A cor do texto sumiria sobre o fundo escuro no tema claro */
+  .bg-fundo-escuro :focus-visible {
+    outline-color: var(--color-texto-sobre-escuro);
   }
 }
